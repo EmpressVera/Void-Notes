@@ -29,7 +29,10 @@ if errorlevel 1 goto failed
 if not exist "..\dist" mkdir "..\dist"
 copy /Y "target\x86_64-pc-windows-msvc\release\void-notes.exe" "..\dist\VoidNotes.exe" >nul
 if errorlevel 1 goto failed
-copy /Y "..\Marked-License.txt" "..\dist\Marked-License.txt" >nul
+copy /Y "..\THIRD-PARTY-LICENSES.txt" "..\dist\THIRD-PARTY-LICENSES.txt" >nul
+if errorlevel 1 goto failed
+copy /Y "..\LICENSE" "..\dist\LICENSE" >nul
+if errorlevel 1 goto failed
 copy /Y "..\Quickstart.txt" "..\dist\Quickstart.txt" >nul
 echo Success. Open dist\VoidNotes.exe.
 popd
