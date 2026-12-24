@@ -1,0 +1,35 @@
+
+*{box-sizing:border-box}body{margin:0;background:#101119;color:#e5e6f2;font:14px "Segoe UI",sans-serif;--line:#303142;--accent:#c6adff}header,nav,footer,.bar{display:flex;align-items:center;gap:7px;padding:10px 18px;border-bottom:1px solid var(--line);flex-wrap:wrap}header{background:#191a26}b.brand{font-size:17px;letter-spacing:-.4px;margin-right:18px}svg{vertical-align:middle;margin-right:8px}button,input,select,textarea{font:inherit;color:inherit;background:#232536;border:1px solid #383a50;border-radius:7px;padding:7px 11px}button,select{cursor:pointer}button:hover{background:#38394a}button:disabled{opacity:.45}button.on,.primary{background:var(--accent);color:#1f162d;border-color:transparent;font-weight:600}.primary:hover,button.on:hover{background:#dbcaff}.push{margin-left:auto}body{height:100dvh;display:flex;flex-direction:column}main{display:flex;min-height:0;flex:1}section,article{overflow:auto;min-width:0;flex:1}section{display:flex;flex-direction:column;border-right:1px solid var(--line)}main.split section{flex:0 0 42%}main.read section,main.edit article{display:none}#source{flex:1;resize:none;background:#141521;border:none;padding:22px 25px;border-radius:0;outline:none;color:#d0d4e6;font:15px/1.65 Consolas,monospace;tab-size:4}nav{padding:7px 16px}nav button{background:none;border:0;font-size:13px}footer{border-top:1px solid var(--line);font-size:12px;color:#b6b8ce}#filename{overflow:hidden;white-space:nowrap;text-overflow:ellipsis;max-width:32vw}article{background:#1b1c29;scrollbar-color:#484962 transparent}#page{max-width:940px;padding:26px clamp(20px,4vw,64px) 100px;margin:auto;font:16px/1.65 "Segoe UI",sans-serif;color:#d6d9e6;overflow-wrap:anywhere}h1,h2,h3{color:#faf9ff;line-height:1.25;letter-spacing:-.5px}h1{font-size:2em;margin:10px 0 12px}h2{margin-top:2em;border-bottom:1px solid #393b50;padding-bottom:10px;font-size:1.45em}strong,a{color:#d6bfff}table{border-collapse:collapse;width:100%;font-size:.9em;margin:15px 0}th,td{border:1px solid #393a50;padding:7px 12px}th{background:#2c2b42;color:#e4daff}tr:nth-child(even){background:#222433}.scroll,.eq{overflow-x:auto}.eq{padding:17px;background:#222336;border-left:3px solid #aa8ded;border-radius:5px;margin:12px 0}math{font-family:"Cambria Math",math;font-size:1.15em;color:#efebff}math[display=block]{width:max-content;margin:0 auto;font-size:1.35em}pre,code{font:14px/1.55 Consolas,monospace;background:#11121c;border-radius:6px}pre{padding:16px;overflow:auto;margin:0}blockquote{border-left:3px solid var(--accent);padding-left:1em}.panel{border:1px solid #43445a;border-radius:10px;padding:14px;margin:15px 0;background:#242539}.panel label{display:flex;flex-direction:column;gap:4px;font-size:13px}.panel input{width:120px}.bar{padding:10px 0;align-items:end;border:0}.panel textarea{width:100%}.panel pre{max-height:420px}.panel summary{cursor:pointer;color:var(--accent)}.bad{color:#ffab94}.out{color:#96e8ce;margin-top:12px}dialog{max-width:min(740px,95vw);border:1px solid #565673;background:#222336;color:white;border-radius:12px;padding:24px}dialog pre{max-height:44vh}dialog::backdrop{background:#070813ba}#outline{max-width:25vw}#status{max-width:65vw} @media(max-width:760px){main.split{flex-direction:column}#filename{max-width:45vw}header{gap:4px}header,nav{padding:6px}button{padding:6px 8px}}@media print{header,nav,footer,section,.panel button{display:none!important}body,main,article,#page{height:auto;display:block;overflow:visible;background:white;color:black}#page *{color:black;background:white}.eq,tr{break-inside:avoid}}
+a{text-decoration:underline;text-underline-offset:3px;cursor:pointer}a:hover{color:#fff}#page math{font-family:"Cambria Math",math}#page .eq{min-height:55px}
+html { color-scheme:dark } #status{overflow-wrap:anywhere} a:focus-visible{outline:2px solid var(--accent)}
+
+[hidden],body.home>header,body.home>nav,body.home>main,body.home>footer,body:not(.home)>#welcome{display:none!important}
+#welcome{overflow:auto;display:flex;flex:1;align-items:safe center;justify-content:center;background:radial-gradient(ellipse at 50% 32%,#242039 0%,#151520 42%,#101119 76%)}
+.landing{text-align:center;width:min(470px,90vw);padding:32px 0}
+.orbit{margin:0;filter:drop-shadow(0 0 18px #ab8bff40)}
+.landing h1{font-size:42px;letter-spacing:-1.7px;margin:4px auto 6px}
+.landing p{margin:0 0 32px;color:#b4b2c9;font-size:16px}
+.choices{background:#1e1f2e;border:1px solid #3c3c52;border-radius:15px;overflow:hidden;box-shadow:0 18px 58px #0606114d}
+.choices button,#files button{display:flex;align-items:center;gap:16px;width:100%;text-align:left;background:transparent;border:0;border-radius:0;min-height:64px;padding:12px 22px;font-weight:500;font-size:16px}
+.choices button+button,#files button+button{border-top:1px solid #353548}
+.choices button:hover,#files button:hover,.choices button:focus-visible{background:#302d46}
+.choices svg{width:23px;height:23px;stroke:var(--accent);stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round;fill:none;margin:0}
+kbd{margin-left:auto;color:#b4b0c8;font:13px "Segoe UI";word-spacing:3px}
+.landing #dropHint{font-size:14px;color:#aaa7bf;margin:26px 0 8px}
+#homeStatus{color:#fdbaac;overflow-wrap:anywhere}
+#resume{color:var(--accent);margin-top:18px;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#directory{margin:18px auto 0;padding:10px;background:#1b1c2a;border-radius:12px;border:1px solid var(--line)}
+.folderbar{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:4px 9px 10px}
+.folderbar b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#search{width:44%;font-size:14px}
+#files{max-height:215px;overflow:auto;padding:6px}
+#files button{min-height:38px;padding:9px;font-size:14px;overflow-wrap:anywhere}
+#home{background:transparent;border:none;padding:4px 5px;color:var(--accent)}
+#home:hover{background:#322e48}
+button:focus-visible{outline:2px solid var(--accent);outline-offset:-3px}
+body.dragging{outline:3px dashed var(--accent);outline-offset:-10px}
+body.home:has(#directory:not([hidden])) .orbit{height:54px}
+body.home:has(#directory:not([hidden])) .landing h1{font-size:28px}
+body.home:has(#directory:not([hidden])) .landing>p{display:none}
+body.home:has(#directory:not([hidden])) .choices button{min-height:40px;padding:9px 18px}
+body.home:has(#directory:not([hidden])) .choices{margin-top:18px}

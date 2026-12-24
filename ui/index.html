@@ -1,0 +1,25 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Void Notes</title>
+<link rel="stylesheet" href="style.css"><body class="home">
+<div id="welcome">
+<div class="landing">
+<svg class="orbit" aria-hidden="true" width="180" height="110" viewBox="0 0 180 110" fill="none">
+<g fill="#cab6ff"><circle cx="20" cy="40" r="1.8"/><circle cx="48" cy="13" r="1.4"/><circle cx="148" cy="82" r="2"/><circle cx="170" cy="35" r="1"/><circle cx="74" cy="98" r="1.2"/><path d="M34 58l1.7 5.3L41 65l-5.3 1.7L34 72l-1.7-5.3L27 65l5.3-1.7zM137 14l1.3 4.7L143 20l-4.7 1.3L137 26l-1.3-4.7L131 20l4.7-1.3z"/></g>
+<g stroke="#c6adff" stroke-width="4.5"><circle cx="90" cy="54" r="29"/><ellipse cx="90" cy="54" rx="47" ry="14.5" transform="rotate(-38 90 54)"/></g><circle cx="90" cy="54" r="5" fill="#c6adff"/></svg>
+<h1>Void Notes</h1>
+<p>Markdown editor with live math preview</p>
+<div class="choices">
+<button id="startNew"><svg viewBox="0 0 24 24"><path d="M14 2H5v20h14V7l-5-5Zm0 0v6h5M9 14h6m-3-3v6"/></svg>New file<kbd>Ctrl N</kbd></button>
+<button id="startOpen"><svg viewBox="0 0 24 24"><path d="M2 18V5h7l3 3h8v3M2 19l4-8h16l-4 8H2Z"/></svg>Open file<kbd>Ctrl O</kbd></button>
+<button id="browse"><svg viewBox="0 0 24 24"><path d="M10 19H2V5h7l3 3h9v3m-3 7 4 4"/><circle cx="15" cy="15" r="4"/></svg>Browse folder<kbd>Ctrl Shift O</kbd></button>
+</div>
+<button id="resume" hidden></button>
+<div id="directory" hidden><div class="folderbar"><b id="folderName"></b><input id="search" type="search" aria-label="Filter files" placeholder="Filter files"></div><div id="files"></div></div>
+<p id="dropHint">Or drop a Markdown file here</p>
+<div id="homeStatus" role="status"></div>
+</div></div>
+<header><button id="home" title="Home (Ctrl+H)"><b class="brand"><svg width="28" height="28" viewBox="0 0 32 32" fill="none" stroke="#c6adff" stroke-width="2"><circle cx="16" cy="16" r="10"/><ellipse cx="16" cy="16" rx="16" ry="5" transform="rotate(-38 16 16)"/><circle cx="16" cy="16" r="2" fill="#c6adff"/></svg>Void Notes</b></button><span id="filename"></span><button id="newDoc" class="push">New</button><button id="open">Open</button><button id="saveAs">Save as</button><button id="save" class="primary">Save</button></header>
+<nav><button id="edit">Edit</button><button id="split" class="on">Split</button><button id="read">Preview</button><button id="link" title="Insert link (Ctrl+K)">Link</button><button id="repair" title="Normalize escaped formulas in the source">Repair math</button><select class="push" id="outline" aria-label="Jump to section"></select><button id="calc" hidden>Python ↓</button></nav>
+<main class="split"><section><textarea placeholder="Start writing Markdown…" id="source" aria-label="Markdown source" spellcheck="false"></textarea></section><article><div id="page"></div></article></main>
+<footer><span id="status" role="status"></span><span id="count" class="push"></span></footer>
+<dialog id="confirmRun"><h2 style="margin:0">Run local Python?</h2><p>This script can read, modify or delete files and access the network as you. Only run code you trust. Closing this dialog cancels the request.</p><pre id="review"></pre><form method="dialog" class="bar"><button value="cancel" autofocus>Cancel</button><button class="primary push" value="yes">Run once</button></form></dialog>
+<script src="marked.js"></script><script src="math.js"></script><script src="editor.js"></script></body></html>

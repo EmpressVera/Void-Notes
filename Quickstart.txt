@@ -1,0 +1,29 @@
+Void Notes 0.3.0 | Windows x64
+
+Extract the ZIP and launch VoidNotes.exe. Windows needs the Microsoft Edge
+WebView2 Runtime. If missing, get the Evergreen Runtime from Microsoft at
+https://developer.microsoft.com/microsoft-edge/webview2/
+
+New file            Ctrl+N
+Open file           Ctrl+O
+Browse folder       Ctrl+Shift+O
+Home                Ctrl+H or the planet logo
+Return to document  Esc on the home screen
+Save                Ctrl+S
+Save as             Ctrl+Shift+S
+Insert link         Ctrl+K
+
+Open a Markdown file to edit it in place. Dragging a file onto the window
+opens a copy. Browse folder lists Markdown files in that folder only.
+Home keeps the current document in memory. Save before exiting.
+
+Math works offline. Use $...$ inline or $$...$$ on separate lines for a
+display formula. Review source changes after using Repair math.
+
+Python is optional. Use an installed Python 3.11 to 3.15 or point the
+VOIDNOTES_PYTHON environment variable to a trusted python.exe. Only run
+scripts you trust. They run with your full account permissions and can
+change files or access the network. Opening a document runs no Python.
+
+This build is unsigned. The app uses a local WebView2 profile for its
+window. It does not require Office, Rust, Node or a separate .NET install.
