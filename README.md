@@ -35,3 +35,23 @@ Fenced code marked python, python3 or py and unlabelled code blocks offer a Run 
 **Run only code you trust.** Scripts can read and change files and access the network with your account permissions. A temporary working directory, output limit and 20-second timeout do not sandbox code or its child processes. Opening a note never runs its code.
 
 The runner checks VOIDNOTES_PYTHON for an absolute interpreter path, then python/python.exe beside the program, then common Windows Python installation paths for versions 3.11 through 3.15. Python is not included in the portable ZIP.
+
+## Security and Transparency
+
+Void Notes is an independently developed Markdown editor. The source code is publicly available for inspection and local compilation.
+
+### Windows Security
+
+Void Notes is currently distributed without a paid code-signing certificate. Windows SmartScreen may display an unfamiliar application or unknown publisher warning when launching the executable.
+
+Only download official releases from this repository. SHA-256 checksums are provided with releases to help verify file integrity.
+
+### Python Execution
+
+Void Notes supports the execution of Python code embedded in Markdown documents. Code execution requires explicit user confirmation and is never triggered automatically when opening a document.
+
+Python scripts execute locally with your user account's permissions. Only execute code you trust.
+
+### Privacy
+
+Void Notes operates locally and requires no account or subscription. The application does not include advertising, analytics, or telemetry. Documents are not uploaded to external servers by the editor.
