@@ -35,17 +35,3 @@ Fenced code marked python, python3 or py and unlabelled code blocks offer a Run 
 **Run only code you trust.** Scripts can read and change files and access the network with your account permissions. A temporary working directory, output limit and 20-second timeout do not sandbox code or its child processes. Opening a note never runs its code.
 
 The runner checks VOIDNOTES_PYTHON for an absolute interpreter path, then python/python.exe beside the program, then common Windows Python installation paths for versions 3.11 through 3.15. Python is not included in the portable ZIP.
-
-## Build locally
-
-Install [Tauri's Windows prerequisites](https://v2.tauri.app/start/prerequisites/) including Visual Studio C++ build tools, the Windows SDK and WebView2. Double-click **Build-Windows.cmd**. It can offer to install Rustup with WinGet. The first build needs internet access to acquire dependencies. A successful build writes dist/VoidNotes.exe.
-
-The Rust desktop host is in src-tauri. Static frontend files are in ui. No JavaScript build step is needed. The repository includes Cargo.lock and the Marked license.
-
-### Testing
-
-Run `cargo test --release --locked` inside src-tauri. Configure VOIDNOTES_PYTHON and add `-- --include-ignored` for the Python integration test. The optional UI test uses Node.js with Playwright, installed Chrome and a trusted Python runtime. Run `node tests/editor.cjs` from the repository root. It simulates native dialogs and exercises the real Python helper.
-
-### Publishing a Windows release
-
-The included Windows workflow runs manually or on a version tag matching v*. It produces a portable package with a SHA-256 checksum and separately attempts an NSIS installer using the Tauri CLI. The installer can fetch WebView2 if missing. Download the workflow artifacts, test them, and attach the inner ZIP and setup EXE to a GitHub release. The workflow does not publish or sign releases.
