@@ -12,7 +12,7 @@ This license provides broad permissions for personal, educational, commercial, a
 
 Third-party components remain subject to their respective original licenses. The MITNC-1.0 restrictions do not supersede or modify independently granted third-party rights.
 
-See [LICENSE](LICENSE) and [THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt) for complete licensing information.
+See [LICENSE](LICENSE) and [THIRD-PARTY-LICENSES.txt](THIRD-PARTY-LICENSES.txt) for complete licensing information.
 
 ## Get started
 
