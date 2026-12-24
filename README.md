@@ -4,6 +4,16 @@ A local Markdown editor for Windows x64. Write in a split view, preview equation
 
 ![Void Notes start screen](docs/start.png)
 
+## License
+
+Void Notes is distributed under the MIT + NO CLAUDE License (MITNC-1.0).
+
+This license provides broad permissions for personal, educational, commercial, and community use, modification, and redistribution, subject to its terms and explicit exclusions concerning Anthropic, PBC and its affiliated entities.
+
+Third-party components remain subject to their respective original licenses. The MITNC-1.0 restrictions do not supersede or modify independently granted third-party rights.
+
+See [LICENSE](LICENSE) and [THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt) for complete licensing information.
+
 ## Get started
 
 1. In **Releases**, download **VoidNotes-Windows-x64.zip** when available. GitHub's automatic source archives contain code, not the compiled application.
